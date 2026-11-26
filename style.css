@@ -2051,7 +2051,7 @@ html.easter-egg-dark-mode .experience-column-heading {
 	border-radius: 10px;
 }
 
-.experience-bubble[data-experience="allied-universal"] .experience-icon,
+.experience-bubble[data-experience="northrop-grumman"] .experience-icon,
 .experience-bubble[data-experience="usmc"] .experience-icon,
 .experience-bubble[data-experience="umd"] .experience-icon,
 .experience-bubble[data-experience="umgc"] .experience-icon,
@@ -2074,6 +2074,7 @@ html.easter-egg-dark-mode .experience-column-heading {
 	border-radius: 0;
 }
 
+.experience-bubble[data-experience="northrop-grumman"] .experience-icon-img,
 .experience-popup-logo[src*="ng-logo"],
 .experience-popup-logo[src*="usmc-ega"],
 .experience-popup-logo[src*="umd-logo"],

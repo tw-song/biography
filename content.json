@@ -143,17 +143,17 @@
       "heading": "Professional Experience",
       "items": [
         {
-          "id": "allied-universal",
+          "id": "northrop-grumman",
           "current": true,
-          "label": "Allied Universal",
-          "image": "misc/experience/au-logo.png",
+          "label": "Northrop Grumman",
+          "image": "misc/experience/ng-logo.png",
           "popup": {
-            "organization": "Allied Universal",
+            "organization": "Northrop Grumman",
             "location": "Annapolis Junction, MD",
             "duration": "January 2025 - Present",
             "type": "Part-Time",
             "title": "Security Professional",
-            "contracted": "Northrop Grumman",
+            "contracted": "Allied Universal",
             "website": "https://www.northropgrumman.com/",
             "body": [
               "As a part-time Security Professional with Northrop Grumman and Allied Universal, I help secure classified and sensitive areas including SCIFs and vaults. I monitor network traffic, register employees in and out using SIMS Client, and perform standard security guard duties such as access control, patrols, incident response, and documentation in accordance with post orders and site procedures."
@@ -560,7 +560,7 @@
     "items": [
       {
         "id": "melon-project",
-        "status": "in-progress",
+        "status": "live",
         "label": "Melon",
         "description": "A personal finance app that runs in its own window. Mac only.",
         "language": [
