@@ -2016,9 +2016,14 @@
             const image = item.image
                 ? `<img class="repository-card-logo" src="${escapeHtml(item.image)}" alt="" width="28" height="28" loading="lazy" decoding="async">`
                 : '';
+            const isLink = Boolean(url);
+            const openTag = isLink
+                ? `<a href="${escapeHtml(url)}" class="bubble repository-card" data-experience="${escapeHtml(item.id)}" target="_blank" rel="noopener noreferrer">`
+                : `<article class="bubble repository-card" data-experience="${escapeHtml(item.id)}">`;
+            const closeTag = isLink ? '</a>' : '</article>';
 
             return `
-            <a href="${escapeHtml(url)}" class="bubble repository-card" data-experience="${escapeHtml(item.id)}" target="_blank" rel="noopener noreferrer">
+            ${openTag}
                 <div class="repository-card-top">
                     ${image}
                     <h3>${escapeHtml(item.label || '')}</h3>
@@ -2031,9 +2036,9 @@
                 <div class="repository-card-meta">
                     <div class="repository-langs">${languages}</div>
                     <span class="repository-updated">${item.updated ? `Updated ${escapeHtml(item.updated)}` : ''}</span>
-                    <span class="repository-open">Open</span>
+                    ${isLink ? '<span class="repository-open">Open</span>' : ''}
                 </div>
-            </a>
+            ${closeTag}
         `;
         }).join('');
     }

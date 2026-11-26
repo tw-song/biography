@@ -5,7 +5,7 @@
     "dates": [
       "Created on April 21, 2025.",
       "Published on August 31, 2025.",
-      "Updated on October 25, 2026."
+      "Updated on November 26, 2026."
     ]
   },
   "home": {
@@ -570,7 +570,7 @@
         ],
         "updated": "October 18, 2026",
         "image": "misc/experience/melon-logo.png",
-        "url": "https://github.com/tw-song/melon"
+        "url": "https://tw-song.github.io/melon"
       },
       {
         "id": "biography",
@@ -583,9 +583,8 @@
           "CSS",
           "JavaScript"
         ],
-        "updated": "October 25, 2026",
-        "image": "misc/home/icon.svg",
-        "url": "https://github.com/tw-song/biography"
+        "updated": "November 26, 2026",
+        "image": "misc/home/icon.svg"
       }
     ]
   },

@@ -1305,8 +1305,8 @@ footer p {
 	transition: background-color 0.12s ease, box-shadow 0.15s ease;
 }
 
-a.repository-card:hover,
-a.repository-card:focus-visible {
+.repository-card:hover,
+.repository-card:focus-visible {
 	background-color: var(--surface-hover);
 	box-shadow:
 		0 4px 16px rgba(0, 0, 0, 0.1),
@@ -1907,10 +1907,10 @@ html.easter-egg-dark-mode .experience-bubble:focus-visible {
 
 html.system-dark-mode .connect-bubble:hover,
 html.easter-egg-dark-mode .connect-bubble:hover,
-html.system-dark-mode a.repository-card:hover,
-html.system-dark-mode a.repository-card:focus-visible,
-html.easter-egg-dark-mode a.repository-card:hover,
-html.easter-egg-dark-mode a.repository-card:focus-visible {
+html.system-dark-mode .repository-card:hover,
+html.system-dark-mode .repository-card:focus-visible,
+html.easter-egg-dark-mode .repository-card:hover,
+html.easter-egg-dark-mode .repository-card:focus-visible {
 	background-color: var(--surface-hover);
 }
 
