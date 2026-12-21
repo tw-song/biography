@@ -5,7 +5,7 @@
     "dates": [
       "Created on April 21, 2025.",
       "Published on August 31, 2025.",
-      "Updated on November 26, 2026."
+      "Updated on December 20, 2026."
     ]
   },
   "home": {
@@ -580,13 +580,13 @@
         "id": "melon-project",
         "status": "live",
         "label": "Melon",
-        "description": "A personal finance app that runs in its own window. Mac only.",
+        "description": "A personal finance app that runs in its own window.",
         "language": [
           "HTML",
           "CSS",
           "JavaScript"
         ],
-        "updated": "November 26, 2026",
+        "updated": "December 20, 2026",
         "image": "misc/experience/melon-logo.png",
         "url": "https://tw-song.github.io/melon"
       },
@@ -601,7 +601,7 @@
           "CSS",
           "JavaScript"
         ],
-        "updated": "November 26, 2026",
+        "updated": "December 20, 2026",
         "image": "misc/home/icon.svg"
       }
     ]
