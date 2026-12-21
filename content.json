@@ -559,7 +559,7 @@
     "subtitle": "A look at my repository.",
     "toast": {
       "title": "Messages",
-      "message": "Open a card to go to the GitHub repository."
+      "message": "Use App to open the project, or GitHub to open the repository."
     },
     "items": [
       {
@@ -574,7 +574,8 @@
         ],
         "updated": "November 26, 2026",
         "image": "misc/experience/draftor-logo.svg",
-        "url": "https://tw-song.github.io/draftor"
+        "app": "https://tw-song.github.io/draftor",
+        "github": "https://github.com/tw-song/draftor"
       },
       {
         "id": "melon-project",
@@ -588,7 +589,8 @@
         ],
         "updated": "December 20, 2026",
         "image": "misc/experience/melon-logo.png",
-        "url": "https://tw-song.github.io/melon"
+        "app": "https://tw-song.github.io/melon",
+        "github": "https://github.com/tw-song/melon"
       },
       {
         "id": "biography",
@@ -602,7 +604,8 @@
           "JavaScript"
         ],
         "updated": "December 20, 2026",
-        "image": "misc/home/icon.svg"
+        "image": "misc/home/icon.svg",
+        "github": "https://github.com/tw-song/biography"
       }
     ]
   },

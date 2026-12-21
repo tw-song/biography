@@ -1397,17 +1397,24 @@ footer p {
 	color: var(--text-muted);
 }
 
-.repository-open {
+.repository-links {
+	display: flex;
+	align-items: center;
+	gap: 12px;
 	margin-left: auto;
+}
+
+.repository-link {
 	font-size: 12px;
 	font-weight: 600;
 	color: var(--text-body);
 	text-decoration: none;
 }
 
-a.repository-card:hover .repository-open,
-a.repository-card:focus-visible .repository-open {
+.repository-link:hover,
+.repository-link:focus-visible {
 	text-decoration: underline;
+	outline: none;
 }
 
 

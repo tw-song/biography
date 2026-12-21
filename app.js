@@ -2008,7 +2008,8 @@
 
     function renderRepositoryItems(items) {
         return items.map((item) => {
-            const url = item.url?.trim() || '';
+            const appUrl = item.app?.trim() || item.url?.trim() || '';
+            const githubUrl = item.github?.trim() || '';
             const status = getRepositoryStatus(item);
             const languages = (item.language || [])
                 .map((language) => `<span class="repository-lang">${escapeHtml(language)}</span>`)
@@ -2016,14 +2017,13 @@
             const image = item.image
                 ? `<img class="repository-card-logo" src="${escapeHtml(item.image)}" alt="" width="28" height="28" loading="lazy" decoding="async">`
                 : '';
-            const isLink = Boolean(url);
-            const openTag = isLink
-                ? `<a href="${escapeHtml(url)}" class="bubble repository-card" data-experience="${escapeHtml(item.id)}" target="_blank" rel="noopener noreferrer">`
-                : `<article class="bubble repository-card" data-experience="${escapeHtml(item.id)}">`;
-            const closeTag = isLink ? '</a>' : '</article>';
+            const links = [
+                appUrl ? `<a href="${escapeHtml(appUrl)}" class="repository-link" target="_blank" rel="noopener noreferrer">App</a>` : '',
+                githubUrl ? `<a href="${escapeHtml(githubUrl)}" class="repository-link" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''
+            ].filter(Boolean).join('');
 
             return `
-            ${openTag}
+            <article class="bubble repository-card" data-experience="${escapeHtml(item.id)}">
                 <div class="repository-card-top">
                     ${image}
                     <h3>${escapeHtml(item.label || '')}</h3>
@@ -2036,9 +2036,9 @@
                 <div class="repository-card-meta">
                     <div class="repository-langs">${languages}</div>
                     <span class="repository-updated">${item.updated ? `Updated ${escapeHtml(item.updated)}` : ''}</span>
-                    ${isLink ? '<span class="repository-open">Open</span>' : ''}
+                    ${links ? `<span class="repository-links">${links}</span>` : ''}
                 </div>
-            ${closeTag}
+            </article>
         `;
         }).join('');
     }
